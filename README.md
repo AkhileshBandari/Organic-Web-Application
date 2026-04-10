@@ -1,5 +1,5 @@
 📌 Project Title: Organic Webpage
-🔗 Live Demo:
+🔗 Live Demo: https://organicwebpage.netlify.app/
 
 👉 View Live Website
 
@@ -9,6 +9,7 @@ This project is a responsive organic-themed website developed as part of my full
 The website highlights organic products/services with an emphasis on structured layout, user-friendly navigation, and visually appealing components. It demonstrates the practical implementation of core web technologies and deployment workflows.
 
 🚀 Key Features
+
 Responsive design (mobile + desktop compatibility)
 Clean and modern UI layout
 Structured sections for products/services
@@ -21,6 +22,7 @@ Deployment: Netlify
 Version Control: Git & GitHub
 
 🧠 What I Learned
+
 Building responsive layouts using CSS
 Structuring scalable frontend architecture
 Hosting and deploying live projects
@@ -44,6 +46,7 @@ Connect real database (MongoDB / PostgreSQL)
 Add authentication (JWT / OAuth)
 Implement real product/cart system
 Improve SEO + performance (Lighthouse > 90)
+
 📌 Conclusion
 
 This project demonstrates foundational skills in web development and deployment. It serves as a stepping stone toward building scalable, production-ready full-stack applications
